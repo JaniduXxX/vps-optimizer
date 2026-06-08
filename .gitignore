@@ -1,0 +1,16 @@
+# Compiled binaries
+vps-optimizer-linux-amd64
+vps-optimizer-linux-arm64
+*.tar.gz
+*.zip
+
+# Go build cache
+/vendor/
+*.test
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
